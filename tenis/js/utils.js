@@ -9,3 +9,9 @@ function shuffle(list) {
   }
   return list;
 }
+function average(nums) {
+  return nums.length ? nums.reduce((sum, n) => sum + n, 0) / nums.length : 0;
+}
+function formatMoney(amount) {
+  return `$${Math.round(amount).toLocaleString("es-ES")}`;
+}
